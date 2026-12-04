@@ -173,26 +173,6 @@ Visit Portfolio →
 </tr>
 </table>
 
----
-
-<!-- ==================== GITHUB STATS ==================== -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=shreyaa-hash&show_icons=true&theme=transparent&hide_border=true&title_color=3C7A78&icon_color=3C7A78&text_color=243B53"
-  />
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyaa-hash&layout=compact&theme=transparent&hide_border=true&title_color=3C7A78&text_color=243B53"
-  />
-</p>
-
-<p align="center">
-  <img width="90%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=shreyaa-hash&theme=transparent&hide_border=true&ring=3C7A78&fire=D6A77A&currStreakLabel=3C7A78"
-  />
-</p>
 
 ---
 
