@@ -136,29 +136,22 @@ View Project →
 </td>
 <td width="50%">
 
-<h3>📦 Smart Inventory & Supply Chain Analytics</h3>
+<h3>🥔 PPTato — AI Presentation Workspace</h3>
 
-A MySQL-based project focused on inventory management and supply chain analytics.
+An AI-powered presentation workspace built with React, FastAPI, MongoDB and Google Gemini. Generate, edit and export presentations with AI assistance.
 
-<a href="https://github.com/shreyaa-hash/SMART-INVENTORY-SUPPLY-CHAIN-ANALYTICS-PLATFORM">
-View Project →
+<a href="https://pp-tato.vercel.app/">
+Live Demo →
+</a>
+&nbsp;|&nbsp;
+<a href="https://github.com/shreyaa-hash/PPTato-">
+View Source →
 </a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
-
-<h3>📈 Sales Dashboard</h3>
-
-A data analytics project using MySQL to explore and analyze sales data.
-
-<a href="https://github.com/shreyaa-hash/sales_dashboard">
-View Project →
-</a>
-
-</td>
 <td width="50%">
 
 <h3>🌐 Portfolio Website</h3>
