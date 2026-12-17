@@ -104,8 +104,12 @@
 
 A smart parking project focused on campus parking management and monitoring.
 
+<a href="https://hsrp-smart-parking-demo.onrender.com/">
+Live Demo →
+</a>
+&nbsp;|&nbsp;
 <a href="https://github.com/shreyaa-hash/hsrp-smart-campus-parking">
-View Project →
+Source Code →
 </a>
 
 </td>
@@ -116,8 +120,14 @@ View Project →
 A GitHub-inspired application built using React, Express, MongoDB and local AI models.
 
 <a href="https://github.com/shreyaa-hash/github-clone">
-View Project →
+Backend Source →
 </a>
+&nbsp;|&nbsp;
+<a href="https://github.com/shreyaa-hash/github-clone-frontend">
+Frontend Source →
+</a>
+<br/>
+<em>Live demo not currently published.</em>
 
 </td>
 </tr>
@@ -129,8 +139,12 @@ View Project →
 
 An ML project using Python and Scikit-learn to predict mental health scores.
 
+<a href="https://mental-health-scoreprediction-1.onrender.com/">
+Live Demo →
+</a>
+&nbsp;|&nbsp;
 <a href="https://github.com/shreyaa-hash/mental_health_scoreprediction">
-View Project →
+Source Code →
 </a>
 
 </td>
@@ -159,7 +173,11 @@ View Source →
 My personal portfolio showcasing my work, skills and projects.
 
 <a href="https://portfolio-lc1f.vercel.app/">
-Visit Portfolio →
+Live Website →
+</a>
+&nbsp;|&nbsp;
+<a href="https://github.com/shreyaa-hash/portfolio">
+Source Code →
 </a>
 
 </td>
