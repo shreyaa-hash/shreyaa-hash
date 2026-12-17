@@ -3,7 +3,7 @@
 <h1 align="center">👋 Hey, I'm Shreya Gupta!</h1>
 
 <p align="center">
-  <img src="assets/shreya-profile.webp" width="180" alt="Shreya Gupta" />
+  <img src="https://avatars.githubusercontent.com/u/196627116?v=4" width="180" alt="Shreya Gupta" />
 </p>
 
 <h3 align="center">AI/ML Developer | Full-Stack Developer</h3>
