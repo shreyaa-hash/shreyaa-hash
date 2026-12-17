@@ -119,6 +119,10 @@ Source Code →
 
 A GitHub-inspired application built using React, Express, MongoDB and local AI models.
 
+<a href="https://github-clone-frontend-iota.vercel.app/">
+Live Demo →
+</a>
+&nbsp;|&nbsp;
 <a href="https://github.com/shreyaa-hash/github-clone">
 Backend Source →
 </a>
@@ -126,8 +130,6 @@ Backend Source →
 <a href="https://github.com/shreyaa-hash/github-clone-frontend">
 Frontend Source →
 </a>
-<br/>
-<em>Live demo not currently published.</em>
 
 </td>
 </tr>
